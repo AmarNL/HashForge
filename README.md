@@ -1,8 +1,16 @@
 # HashForge
 
-> **Status:** Early Scaffold / Planning
+> **Status:** `v0.1.0` — Working Python CLI (stdlib only, no dependencies)
 
-Fast native checksum & signature verifier (SHA-256, SHA-512, BLAKE3, PGP/Authenticode) plus a NAS backup bit-rot scanner.
+Fast native checksum & bit-rot verifier (`SHA-256`, `SHA-512`, `SHA-1`, `MD5`) for downloads and NAS backup folders.
+
+## Usage
+
+```bash
+python src/main.py hash ./path/to/file_or_dir --algo sha256
+python src/main.py manifest ./backup_dir -o manifest.json
+python src/main.py verify manifest.json
+```
 
 ## Planned Features
 
